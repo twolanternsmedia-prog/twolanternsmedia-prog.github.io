@@ -13,3 +13,9 @@ footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid #262f3d; col
          text-align: center; }
 footer a { margin: 0 10px; }
 .small { color: var(--muted); font-size: 15px; }
+.eps { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 18px; margin: 16px 0; }
+.ep { display: block; text-decoration: none; color: var(--ink); background: var(--panel);
+      border: 1px solid #262f3d; border-radius: 10px; overflow: hidden; }
+.ep img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+.ep span { display: block; padding: 10px 12px; font-size: 15px; line-height: 1.4; }
+.ep:hover { border-color: var(--amber); }
